@@ -18,6 +18,21 @@ class LinkedList {
         head = newNode;
     }
 
+    // Insert at end
+    public void insertAtEnd(int data) {
+        Node newNode = new Node(data);
+        if (head == null) {
+            head = newNode;
+            return;
+        }
+        Node current = head;
+        while (current.next != null) {
+            current = current.next;
+        }
+        current.next = newNode;
+    }
+
+    // Display the linked list
     public void display() {
         Node current = head;
         while (current != null) {
@@ -27,20 +42,6 @@ class LinkedList {
         System.out.println("null");
     }
 }
-// Add inside LinkedList class
-public void insertAtEnd(int data) {
-    Node newNode = new Node(data);
-    if (head == null) {
-        head = newNode;
-        return;
-    }
-    Node current = head;
-    while (current.next != null) {
-        current = current.next;
-    }
-    current.next = newNode;
-}
-
 public class LinkedListDemo {
     public static void main(String[] args) {
         LinkedList list = new LinkedList();
@@ -58,4 +59,3 @@ public class LinkedListDemo {
         list.display();
     }
 }
-
