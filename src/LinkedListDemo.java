@@ -44,15 +44,18 @@ public void insertAtEnd(int data) {
 public class LinkedListDemo {
     public static void main(String[] args) {
         LinkedList list = new LinkedList();
+
+        // Insert at beginning
         list.insertAtBeginning(10);
         list.insertAtBeginning(20);
         list.insertAtBeginning(30);
 
-        System.out.println("Linked List after inserting at beginning:");
-        list.display();
-list.insertAtEnd(40);
-System.out.println("Linked List after inserting at end:");
-list.display();
+        // Insert at end
+        list.insertAtEnd(40);
+        list.insertAtEnd(50);
 
+        System.out.println("Linked List after inserting at beginning and end:");
+        list.display();
     }
 }
+
